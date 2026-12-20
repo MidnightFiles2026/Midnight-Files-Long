@@ -14,7 +14,7 @@ chat_id = os.environ.get('CHAT_ID')
 telegram_token = os.environ.get('TELEGRAM_BOT_TOKEN')
 
 # 👇 Naye Creepy/Suspense Channel ka naam 👇
-channel_name = "MF®" 
+channel_name = "MF" 
 
 print(f"DEBUG: Processing {len(scenes_data)} scenes async...")
 
